@@ -18,7 +18,7 @@ export const AuthProvider = ({ children }) => {
 
   // Configure axios defaults
   axios.defaults.withCredentials = true;
-  axios.defaults.baseURL = process.env.REACT_APP_API_URL || 'https://eron-back.onrender.com';
+  axios.defaults.baseURL = process.env.REACT_APP_API_URL || 'https://lead-management-system-backend-cr2c.onrender.com';
 
   const checkAuth = async () => {
     try {
